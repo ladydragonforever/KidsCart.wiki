@@ -18,7 +18,7 @@
 `id` | string | required
 `fname` | string | required
 `selected meals` | array |
-`preferences | array |
+`preferences` | array |
 `favorites` | array |
 `date` | date | default Date.now
 
