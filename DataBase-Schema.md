@@ -22,7 +22,7 @@
 `favorites` | array |
 `date` | date | default Date.now
 
-## `meals` same as custom meals except all pre-seeded meals are added by a master user
+## `meals` same as custom meals except all pre-seeded meals are added with a admin user_id
 **column name** | **data type** | **details**
 --- | --- | ---
 `id` | string | required
