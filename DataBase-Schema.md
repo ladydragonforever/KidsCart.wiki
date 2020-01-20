@@ -22,3 +22,16 @@
 `favorites` | array |
 `date` | date | default Date.now
 
+## `meals` same as custom meals except all pre-seeded meals are added by a master user
+**column name** | **data type** | **details**
+--- | --- | ---
+`id` | string | required
+`title` | string | required
+`tags` | array | required
+`ingredients` | array | 
+`instructions` | array |
+`photoUrl` | string | required
+`date` | date | default Date.now
+
+
+
