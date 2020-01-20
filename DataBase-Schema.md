@@ -49,7 +49,7 @@
 `meal_id` | number | required
 `date` | date | default Date.now
 
-## `tags` joins table
+## `tags` 
 **column name** | **data type** | **details**
 --- | --- | ---
 `id` | string | required
