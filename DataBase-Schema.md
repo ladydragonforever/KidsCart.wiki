@@ -18,7 +18,7 @@
 `id` | string | required
 `fname` | string | required
 `selected meals` | array |
-`preferences` | array |
+`tag_ids` <- preferences| array |
 `favorites` | array |
 `date` | date | default Date.now
 
@@ -27,7 +27,7 @@
 --- | --- | ---
 `id` | string | required
 `title` | string | required
-`tags` | array | required
+`tag_ids` | array | required
 `ingredients` | array | 
 `instructions` | array |
 `photoUrl` | string | required
@@ -48,4 +48,3 @@
 `child_id` | number | required
 `meal_id` | number | required
 `date` | date | default Date.now
-
