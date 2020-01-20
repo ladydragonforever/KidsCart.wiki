@@ -48,3 +48,9 @@
 `child_id` | number | required
 `meal_id` | number | required
 `date` | date | default Date.now
+
+## `tags` joins table
+**column name** | **data type** | **details**
+--- | --- | ---
+`id` | string | required
+`title` | string | required
