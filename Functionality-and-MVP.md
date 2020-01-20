@@ -1,6 +1,6 @@
--Auth
--Search
--Preference selection
--Lunchbox CRUD
--User profile
--Shopping list
+- Auth
+- Search
+- Preference selection
+- Lunchbox CRUD
+- User profile
+- Shopping list
