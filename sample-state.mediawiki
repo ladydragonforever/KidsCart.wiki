@@ -1,4 +1,4 @@
-{
+ {
   entities: {
     users: {
       1: {
@@ -10,3 +10,6 @@
         children: [1, 2],
         custom meals: [55, 56], 
       }
+   children
+
+
