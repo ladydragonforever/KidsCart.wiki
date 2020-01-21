@@ -15,7 +15,7 @@
 **column name** | **data type** | **details**
 --- | --- | ---
 `id` | string | required
-`parent_id | number | required
+`parent_id` | number | required
 `fname` | string | required
 `tag_ids` <- preferences| array |
 `date` | date | default Date.now
