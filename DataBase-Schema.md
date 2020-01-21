@@ -7,8 +7,6 @@
 `email` | string | required
 `fname` | string | required
 `lname` | string | required
-`children` | array |
-`custom meals` | array |
 `password_digest` | string | required
 `session_token` | string | required, unique
 `date` | date | default Date.now
@@ -17,10 +15,9 @@
 **column name** | **data type** | **details**
 --- | --- | ---
 `id` | string | required
+`parent_id | number | required
 `fname` | string | required
-`selected meals` | array |
 `tag_ids` <- preferences| array |
-`favorites` | array |
 `date` | date | default Date.now
 
 ## `meals` same as custom meals except all pre-seeded meals are added with an admin user_id
@@ -30,7 +27,7 @@
 `title` | string | required
 `tag_ids` | array | required
 `ingredients` | array | 
-`instructions` | array |
+`instructions` | string |
 `photoUrl` | string | required
 `date` | date | default Date.now
 
