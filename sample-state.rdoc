@@ -60,12 +60,15 @@
       }
    tags: {
         1: {
+           id: 1
            title: Vegetarian,
           }
         3: {
+           id: 3
            title: Chinese,
           }
          4: {
+           id: 4
            title: Healthy,
           }
       }
