@@ -1,6 +1,0 @@
-- Auth
-- Search
-- Preference selection
-- Lunchbox CRUD
-- User profile
-- Shopping list
